@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-11-28",
+  "mise_a_jour": "2026-11-29",
   "themes": [
     {
       "id": "cyber",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "Nos chroniqueuses et chroniqueurs ont du talent — « Libre à vous ! » du 10 novembre 2026 — Podcasts et références",
+          "lien": "https://linuxfr.org/news/nos-chroniqueuses-et-chroniqueurs-ont-du-talent-libre-a-vous-du-10-novembre-2026-podcasts-et-references",
+          "source": "LinuxFR",
+          "date": "2026-11-29",
+          "resume": "290e émission « Libre à vous ! » de l’April. Podcast et programme : La chronique Que libérer d’autre que du logiciel d’Antanak La chronique Brouillon pour des…"
+        },
+        {
+          "titre": "SPIP et ses mises à jour",
+          "lien": "https://linuxfr.org/news/spip-et-ses-mises-a-jour",
+          "source": "LinuxFR",
+          "date": "2026-11-28",
+          "resume": "Le système de gestion de contenu (CMS) a l’écureuil a connu un été et un début d’automne chargé en mises à jour diverse, parfois à distance de quelques jours…"
+        },
+        {
           "titre": "La troisième vie de nos smartphones - Podcast Projets Libres",
           "lien": "https://linuxfr.org/news/la-troisieme-vie-de-nos-smartphones-podcast-projets-libres",
           "source": "LinuxFR",
           "date": "2026-11-26",
           "resume": "Comment faire durer au maximum nos anciens téléphones tout en les déGAFAMisant ? Quelles sont les étapes pour flasher son téléphone ? Que faut-il savoir avant…"
-        },
-        {
-          "titre": "Coretilus",
-          "lien": "https://linuxfr.org/news/coretilus",
-          "source": "LinuxFR",
-          "date": "2026-11-25",
-          "resume": "Coretilus est un projet libre qui rend hommage — de façon totalement inutile donc absolument indispensable — aux commandes Unix classiques… avec des animations…"
-        },
-        {
-          "titre": "LuneOS en 2026",
-          "lien": "https://linuxfr.org/news/luneos-en-2026",
-          "source": "LinuxFR",
-          "date": "2026-11-22",
-          "resume": "3 ans déjà… En février 2024 , je vous parlais de la sortie de la distribution GNU/Linux pour téléphones mobiles et tablettes LuneOS « Eiskaffe ». Dans cette…"
         }
       ]
     },
@@ -62,6 +62,13 @@
       "titre": "Systèmes & réseaux",
       "titre_en": "Systems & networks",
       "articles": [
+        {
+          "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
+          "lien": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+          "source": "IT-Connect",
+          "date": "2026-11-29",
+          "resume": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post…"
+        },
         {
           "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
           "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
@@ -75,13 +82,6 @@
           "source": "IT-Connect",
           "date": "2026-11-27",
           "resume": "KB5138318 : Microsoft a corrigé en urgence les écrans bleus de la mort (erreur 0x139) causés par le hotpatch de novembre 2026 sur Windows Server 2025. Le post…"
-        },
-        {
-          "titre": "Danfoss, Mitel MiCollab, Juniper, Xen Orchestra : la CISA alerte sur 10 failles exploitées",
-          "lien": "https://www.it-connect.fr/danfoss-mitel-juniper-xen-orchestra-10-failles-exploitees-cisa/",
-          "source": "IT-Connect",
-          "date": "2026-11-27",
-          "resume": "La CISA a ajouté 10 failles exploitées à son catalogue KEV : contrôleurs Danfoss, Mitel MiCollab, Juniper et Xen Orchestra. Voici les failles en question. Le…"
         }
       ]
     },
