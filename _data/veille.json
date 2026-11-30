@@ -1,11 +1,18 @@
 {
-  "mise_a_jour": "2026-11-29",
+  "mise_a_jour": "2026-11-30",
   "themes": [
     {
       "id": "cyber",
       "titre": "Cybersécurité",
       "titre_en": "Cybersecurity",
       "articles": [
+        {
+          "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
+          "source": "CERT-FR",
+          "date": "2026-11-30",
+          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
+        },
         {
           "titre": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
@@ -19,13 +26,6 @@
           "source": "CERT-FR",
           "date": "2026-11-18",
           "resume": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de…"
-        },
-        {
-          "titre": "Multiples vulnérabilités dans F5 NGINX (18 novembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-017/",
-          "source": "CERT-FR",
-          "date": "2026-11-18",
-          "resume": "Le 18 novembre 2026, F5 a publié deux avis de sécurité concernant les vulnérabilités CVE-2026-123633 et CVE-2026-123007. Celles-ci affectent NGINX Open Source…"
         }
       ]
     },
@@ -34,6 +34,13 @@
       "titre": "Linux & logiciel libre",
       "titre_en": "Linux & open source",
       "articles": [
+        {
+          "titre": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
+          "lien": "https://linuxfr.org/news/venez-nous-retrouver-a-open-source-experience-les-9-et-10-decembre-osxp2026",
+          "source": "LinuxFR",
+          "date": "2026-11-29",
+          "resume": "Sixième édition déjà pour Open Source Experience, devenu un incontournable de la fin d’année : rendez-vous la semaine prochaine, mercredi 9 et jeudi 10…"
+        },
         {
           "titre": "Nos chroniqueuses et chroniqueurs ont du talent — « Libre à vous ! » du 10 novembre 2026 — Podcasts et références",
           "lien": "https://linuxfr.org/news/nos-chroniqueuses-et-chroniqueurs-ont-du-talent-libre-a-vous-du-10-novembre-2026-podcasts-et-references",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-11-28",
           "resume": "Le système de gestion de contenu (CMS) a l’écureuil a connu un été et un début d’automne chargé en mises à jour diverse, parfois à distance de quelques jours…"
-        },
-        {
-          "titre": "La troisième vie de nos smartphones - Podcast Projets Libres",
-          "lien": "https://linuxfr.org/news/la-troisieme-vie-de-nos-smartphones-podcast-projets-libres",
-          "source": "LinuxFR",
-          "date": "2026-11-26",
-          "resume": "Comment faire durer au maximum nos anciens téléphones tout en les déGAFAMisant ? Quelles sont les étapes pour flasher son téléphone ? Que faut-il savoir avant…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Azure API Management : une faille exploitée a exposé des secrets, Have I Been Pwned est concerné !",
-          "lien": "https://www.it-connect.fr/azure-api-management-classic-faille-secrets-hibp/",
+          "titre": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
+          "lien": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
           "source": "IT-Connect",
-          "date": "2026-11-29",
-          "resume": "Une faille exploitée dans Azure API Management Classic a exposé des secrets, et Have I Been Pwned prévient ses abonnés. Voici ce qu'il faut savoir. Le post…"
+          "date": "2026-11-30",
+          "resume": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le…"
         },
         {
-          "titre": "VMware ESXi et Proxmox VE : des ransomwares déployés avec des identifiants mal protégés",
-          "lien": "https://www.it-connect.fr/blacknevas-ransomware-vmware-esxi-vcenter/",
+          "titre": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
+          "lien": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
           "source": "IT-Connect",
-          "date": "2026-11-27",
-          "resume": "BlackNevas et The Gentlemen ont frappé des hyperviseurs VMware ESXi et Proxmox VE avec de simples identifiants volés ou stockés au mauvais endroit. Le post…"
+          "date": "2026-11-30",
+          "resume": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc…"
         },
         {
-          "titre": "Windows Server 2025 : Microsoft corrige en urgence un bug d’écran bleu lié à la mise à jour de novembre",
-          "lien": "https://www.it-connect.fr/windows-server-2025-kb5138318-hotpatch-ecran-bleu/",
+          "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
+          "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
           "source": "IT-Connect",
-          "date": "2026-11-27",
-          "resume": "KB5138318 : Microsoft a corrigé en urgence les écrans bleus de la mort (erreur 0x139) causés par le hotpatch de novembre 2026 sur Windows Server 2025. Le post…"
+          "date": "2026-11-30",
+          "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post…"
         }
       ]
     },
