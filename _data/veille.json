@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-11-30",
+  "mise_a_jour": "2026-12-01",
   "themes": [
     {
       "id": "cyber",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "SpeedCrunch 1.2 la calculette ergonomique rapide",
+          "lien": "https://linuxfr.org/news/speedcrunch-1-2-la-calculette-ergonomique-rapide",
+          "source": "LinuxFR",
+          "date": "2026-12-01",
+          "resume": "J'adore SpeedCrunch. C'est une calculette puissante, ergonomique, dont l'interface se décline comme on veut. La mienne est dépouillée, il n'y a rien, je fais…"
+        },
+        {
+          "titre": "Revue de presse de l’April pour la semaine 48 de l’année 2026",
+          "lien": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-48-de-l-annee-2026",
+          "source": "LinuxFR",
+          "date": "2026-11-30",
+          "resume": "Cette revue de presse sur Internet fait partie du travail de veille mené par l’April dans le cadre de son action de défense et de promotion du logiciel libre…"
+        },
+        {
           "titre": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
           "lien": "https://linuxfr.org/news/venez-nous-retrouver-a-open-source-experience-les-9-et-10-decembre-osxp2026",
           "source": "LinuxFR",
           "date": "2026-11-29",
           "resume": "Sixième édition déjà pour Open Source Experience, devenu un incontournable de la fin d’année : rendez-vous la semaine prochaine, mercredi 9 et jeudi 10…"
-        },
-        {
-          "titre": "Nos chroniqueuses et chroniqueurs ont du talent — « Libre à vous ! » du 10 novembre 2026 — Podcasts et références",
-          "lien": "https://linuxfr.org/news/nos-chroniqueuses-et-chroniqueurs-ont-du-talent-libre-a-vous-du-10-novembre-2026-podcasts-et-references",
-          "source": "LinuxFR",
-          "date": "2026-11-29",
-          "resume": "290e émission « Libre à vous ! » de l’April. Podcast et programme : La chronique Que libérer d’autre que du logiciel d’Antanak La chronique Brouillon pour des…"
-        },
-        {
-          "titre": "SPIP et ses mises à jour",
-          "lien": "https://linuxfr.org/news/spip-et-ses-mises-a-jour",
-          "source": "LinuxFR",
-          "date": "2026-11-28",
-          "resume": "Le système de gestion de contenu (CMS) a l’écureuil a connu un été et un début d’automne chargé en mises à jour diverse, parfois à distance de quelques jours…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Purgatorius : une application open source pour faire le ménage dans votre boîte Gmail",
-          "lien": "https://www.it-connect.fr/purgatorius-nettoyer-gmail-open-source/",
+          "titre": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
+          "lien": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
           "source": "IT-Connect",
-          "date": "2026-11-30",
-          "resume": "Purgatorius, une application open source gratuite, affiche votre boîte Gmail en carte interactive pour repérer et supprimer ce qui occupe le plus de place. Le…"
+          "date": "2026-12-01",
+          "resume": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber…"
         },
         {
-          "titre": "Roc 0.1.0 : après huit ans de développement, ce langage fonctionnel sort sa première version",
-          "lien": "https://www.it-connect.fr/roc-0-1-0-langage-fonctionnel-premiere-version/",
+          "titre": "Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA",
+          "lien": "https://www.it-connect.fr/google-historique-recherche-entrainement-ia/",
           "source": "IT-Connect",
-          "date": "2026-11-30",
-          "resume": "Après huit ans de développement, le langage fonctionnel Roc sort sa version 0.1.0, avec un compilateur réécrit en Zig. Voici ce qu'il faut savoir. Le post Roc…"
+          "date": "2026-12-01",
+          "resume": "Google va permettre de garder l'historique des services de recherche tout en refusant que votre activité serve à entraîner son IA. Voici ce qu'il faut savoir…"
         },
         {
-          "titre": "nvdriver : ce pilote NVIDIA open source pour Linux promet de lever les bridages logiciels",
-          "lien": "https://www.it-connect.fr/nvdriver-pilote-nvidia-linux-rust-ia/",
+          "titre": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
+          "lien": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
           "source": "IT-Connect",
-          "date": "2026-11-30",
-          "resume": "nvdriver, un pilote noyau Linux open source pour GPU NVIDIA réécrit en Rust avec l'IA, et il promet de lever les bridages logiciels imposés par NVIDIA. Le post…"
+          "date": "2026-12-01",
+          "resume": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post…"
         }
       ]
     },
@@ -91,25 +91,25 @@
       "titre_en": "Artificial intelligence",
       "articles": [
         {
+          "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+          "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+          "source": "ActuIA",
+          "date": "2026-12-01",
+          "resume": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes…"
+        },
+        {
+          "titre": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+          "lien": "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
+          "source": "ActuIA",
+          "date": "2026-12-01",
+          "resume": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du…"
+        },
+        {
           "titre": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
           "lien": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
           "source": "ActuIA",
           "date": "2026-11-28",
           "resume": "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits…"
-        },
-        {
-          "titre": "L'IA moins chère peut-elle appauvrir tout le monde ?",
-          "lien": "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
-          "source": "ActuIA",
-          "date": "2026-11-26",
-          "resume": "L'IA ne fait pas que déplacer la richesse : elle peut en supprimer, quand elle produit ce que personne ne lit, efface un signal comme la lettre de motivation…"
-        },
-        {
-          "titre": "OpenAI revendique une limite de vitesse pour le calcul qui fait tourner l'IA",
-          "lien": "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/",
-          "source": "ActuIA",
-          "date": "2026-11-26",
-          "resume": "OpenAI affirme que l'exposant de la multiplication de matrices vaut exactement 9/4, soit 2,25 : multiplier deux matrices de taille n demanderait au moins la…"
         }
       ]
     }
