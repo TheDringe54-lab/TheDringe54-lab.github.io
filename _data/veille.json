@@ -1,11 +1,18 @@
 {
-  "mise_a_jour": "2026-12-01",
+  "mise_a_jour": "2026-12-03",
   "themes": [
     {
       "id": "cyber",
       "titre": "Cybersécurité",
       "titre_en": "Cybersecurity",
       "articles": [
+        {
+          "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
+          "source": "CERT-FR",
+          "date": "2026-12-02",
+          "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab…"
+        },
         {
           "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
@@ -19,13 +26,6 @@
           "source": "CERT-FR",
           "date": "2026-11-23",
           "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
-        },
-        {
-          "titre": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-          "source": "CERT-FR",
-          "date": "2026-11-18",
-          "resume": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de…"
         }
       ]
     },
@@ -34,6 +34,13 @@
       "titre": "Linux & logiciel libre",
       "titre_en": "Linux & open source",
       "articles": [
+        {
+          "titre": "simpleParallax.js 8.0 : huit ans à optimiser un effet parallaxe sur une simple balise",
+          "lien": "https://linuxfr.org/news/simpleparallax-js-8-0-huit-ans-a-optimiser-un-effet-parallaxe-sur-une-simple-balise-img",
+          "source": "LinuxFR",
+          "date": "2026-12-02",
+          "resume": "simpleParallax.js est une petite bibliothèque JavaScript libre (licence MIT, sans dépendance) qui ajoute un effet parallaxe à n'importe quelle image d'une page…"
+        },
         {
           "titre": "SpeedCrunch 1.2 la calculette ergonomique rapide",
           "lien": "https://linuxfr.org/news/speedcrunch-1-2-la-calculette-ergonomique-rapide",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-11-30",
           "resume": "Cette revue de presse sur Internet fait partie du travail de veille mené par l’April dans le cadre de son action de défense et de promotion du logiciel libre…"
-        },
-        {
-          "titre": "Venez nous retrouver à Open Source Experience les 9 et 10 décembre #OSXP2026",
-          "lien": "https://linuxfr.org/news/venez-nous-retrouver-a-open-source-experience-les-9-et-10-decembre-osxp2026",
-          "source": "LinuxFR",
-          "date": "2026-11-29",
-          "resume": "Sixième édition déjà pour Open Source Experience, devenu un incontournable de la fin d’année : rendez-vous la semaine prochaine, mercredi 9 et jeudi 10…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
-          "lien": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+          "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
+          "lien": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
           "source": "IT-Connect",
-          "date": "2026-12-01",
-          "resume": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber…"
+          "date": "2026-12-02",
+          "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post…"
         },
         {
-          "titre": "Google fait marche arrière : votre historique ne servira plus forcément à entraîner son IA",
-          "lien": "https://www.it-connect.fr/google-historique-recherche-entrainement-ia/",
+          "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
+          "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
           "source": "IT-Connect",
-          "date": "2026-12-01",
-          "resume": "Google va permettre de garder l'historique des services de recherche tout en refusant que votre activité serve à entraîner son IA. Voici ce qu'il faut savoir…"
+          "date": "2026-12-02",
+          "resume": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le…"
         },
         {
-          "titre": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
-          "lien": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
+          "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
+          "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
           "source": "IT-Connect",
-          "date": "2026-12-01",
-          "resume": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post…"
+          "date": "2026-12-02",
+          "resume": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post…"
         }
       ]
     },
@@ -90,6 +90,13 @@
       "titre": "Intelligence artificielle",
       "titre_en": "Artificial intelligence",
       "articles": [
+        {
+          "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+          "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+          "source": "ActuIA",
+          "date": "2026-12-03",
+          "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en…"
+        },
         {
           "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
           "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
@@ -103,13 +110,6 @@
           "source": "ActuIA",
           "date": "2026-12-01",
           "resume": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du…"
-        },
-        {
-          "titre": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
-          "lien": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
-          "source": "ActuIA",
-          "date": "2026-11-28",
-          "resume": "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits…"
         }
       ]
     }
