@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-03",
+  "mise_a_jour": "2026-12-04",
   "themes": [
     {
       "id": "cyber",
@@ -7,11 +7,11 @@
       "titre_en": "Cybersecurity",
       "articles": [
         {
-          "titre": "Multiples vulnérabilités dans Mitel MiCollab (02 décembre 2026)",
+          "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
           "source": "CERT-FR",
           "date": "2026-12-02",
-          "resume": "Le 16 novembre 2026, Mitel a publié un avis de sécurité concernant cinq vulnérabilités affectant le composant *Audio, Web and Video Conferencing* de MiCollab…"
+          "resume": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des…"
         },
         {
           "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "XWiki et CryptPad : la gestion des identifiants CVE passe sous l'égide de l'ENISA",
+          "lien": "https://linuxfr.org/news/xwiki-et-cryptpad-la-gestion-des-identifiants-cve-passe-sous-l-egide-de-l-enisa",
+          "source": "LinuxFR",
+          "date": "2026-12-03",
+          "resume": "Depuis le 2 décembre 2026, XWiki SAS fait partie des autorités de numérotation CVE (CVE Numbering Authorities, ou CNA) rattachées à l'Agence de l'Union…"
+        },
+        {
+          "titre": "Virtum, des labs de machines virtuelles KVM décrits dans un fichier YAML",
+          "lien": "https://linuxfr.org/news/virtum-des-labs-de-machines-virtuelles-kvm-decrits-dans-un-fichier-yaml",
+          "source": "LinuxFR",
+          "date": "2026-12-03",
+          "resume": "Virtum est un logiciel libre (licence Apache-2.0) qui lance des machines virtuelles (VM) KVM sur un poste Linux, seules ou en « labs » de plusieurs machines…"
+        },
+        {
           "titre": "simpleParallax.js 8.0 : huit ans à optimiser un effet parallaxe sur une simple balise",
           "lien": "https://linuxfr.org/news/simpleparallax-js-8-0-huit-ans-a-optimiser-un-effet-parallaxe-sur-une-simple-balise-img",
           "source": "LinuxFR",
           "date": "2026-12-02",
           "resume": "simpleParallax.js est une petite bibliothèque JavaScript libre (licence MIT, sans dépendance) qui ajoute un effet parallaxe à n'importe quelle image d'une page…"
-        },
-        {
-          "titre": "SpeedCrunch 1.2 la calculette ergonomique rapide",
-          "lien": "https://linuxfr.org/news/speedcrunch-1-2-la-calculette-ergonomique-rapide",
-          "source": "LinuxFR",
-          "date": "2026-12-01",
-          "resume": "J'adore SpeedCrunch. C'est une calculette puissante, ergonomique, dont l'interface se décline comme on veut. La mienne est dépouillée, il n'y a rien, je fais…"
-        },
-        {
-          "titre": "Revue de presse de l’April pour la semaine 48 de l’année 2026",
-          "lien": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-48-de-l-annee-2026",
-          "source": "LinuxFR",
-          "date": "2026-11-30",
-          "resume": "Cette revue de presse sur Internet fait partie du travail de veille mené par l’April dans le cadre de son action de défense et de promotion du logiciel libre…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Shadow à l’arrêt depuis dimanche : une attaque attribuée à des agents IA visait ses GPU",
-          "lien": "https://www.it-connect.fr/shadow-pc-cyberattaque-agents-ia/",
+          "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
+          "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
           "source": "IT-Connect",
-          "date": "2026-12-02",
-          "resume": "Shadow a coupé ses services après une cyberattaque visant ses GPU, attribuée à des agents IA. Données, retour du service : voici ce que l'on sait. Le post…"
+          "date": "2026-12-04",
+          "resume": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post…"
         },
         {
-          "titre": "USB2Shell (CVE-2026-98232) : une clé USB piégée suffit pour devenir root sur Linux",
-          "lien": "https://www.it-connect.fr/usb2shell-cve-2026-98232-faille-noyau-linux-usb-root/",
+          "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
+          "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
           "source": "IT-Connect",
-          "date": "2026-12-02",
-          "resume": "USB2Shell (CVE-2026-98232) : une faille du noyau Linux 6.5+ permet à un périphérique USB piégé d'obtenir un accès root, même sur une machine verrouillée. Le…"
+          "date": "2026-12-03",
+          "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le…"
         },
         {
-          "titre": "Fuite de données ARTE : 577 000 adresses e-mail exposées, vérifiez si vous êtes concerné",
-          "lien": "https://www.it-connect.fr/arte-fuite-donnees-educarte-have-i-been-pwned/",
+          "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
+          "lien": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
           "source": "IT-Connect",
-          "date": "2026-12-02",
-          "resume": "Près de 577 000 adresses e-mail d'Educ'ARTE, ARTE VOD et de la Médiathèque Numérique figurent désormais dans Have I Been Pwned. Voici ce que l'on sait. Le post…"
+          "date": "2026-12-03",
+          "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le…"
         }
       ]
     },
