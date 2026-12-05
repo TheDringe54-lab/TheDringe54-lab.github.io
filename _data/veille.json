@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-04",
+  "mise_a_jour": "2026-12-05",
   "themes": [
     {
       "id": "cyber",
@@ -35,6 +35,13 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
+          "lien": "https://linuxfr.org/news/slitaz-5-1-rc1-un-bureau-complet-en-moins-de-100-mo-en-32-et-64-bits",
+          "source": "LinuxFR",
+          "date": "2026-12-04",
+          "resume": "SliTaz GNU/Linux, la petite distribution qui tourne entièrement en RAM, publie SliTaz 5.1-RC1, la release candidate de SliTaz 5.1 et la première nouvelle…"
+        },
+        {
           "titre": "XWiki et CryptPad : la gestion des identifiants CVE passe sous l'égide de l'ENISA",
           "lien": "https://linuxfr.org/news/xwiki-et-cryptpad-la-gestion-des-identifiants-cve-passe-sous-l-egide-de-l-enisa",
           "source": "LinuxFR",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-12-03",
           "resume": "Virtum est un logiciel libre (licence Apache-2.0) qui lance des machines virtuelles (VM) KVM sur un poste Linux, seules ou en « labs » de plusieurs machines…"
-        },
-        {
-          "titre": "simpleParallax.js 8.0 : huit ans à optimiser un effet parallaxe sur une simple balise",
-          "lien": "https://linuxfr.org/news/simpleparallax-js-8-0-huit-ans-a-optimiser-un-effet-parallaxe-sur-une-simple-balise-img",
-          "source": "LinuxFR",
-          "date": "2026-12-02",
-          "resume": "simpleParallax.js est une petite bibliothèque JavaScript libre (licence MIT, sans dépendance) qui ajoute un effet parallaxe à n'importe quelle image d'une page…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Proxmox Datacenter Manager 1.2 : dossiers, actions groupées, consoles… Découvrez les nouveautés !",
-          "lien": "https://www.it-connect.fr/proxmox-datacenter-manager-1-2-nouveautes/",
+          "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
+          "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+          "source": "IT-Connect",
+          "date": "2026-12-05",
+          "resume": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à…"
+        },
+        {
+          "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
+          "lien": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
           "source": "IT-Connect",
           "date": "2026-12-04",
-          "resume": "Disponible depuis le 2 décembre 2026, Proxmox Datacenter Manager (PDM) 1.2 range les serveurs distants en dossiers et délègue les accès par dossier. Le post…"
+          "resume": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le…"
         },
         {
-          "titre": "PhoneBox : transformer un vieux smartphone Android en dashboard tactile pour votre PC",
-          "lien": "https://www.it-connect.fr/tuto-phonebox-transformer-un-appareil-android-en-dashboard-tactile-pc/",
+          "titre": "Arke : l’alternative open source à l’Explorateur de Windows",
+          "lien": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
           "source": "IT-Connect",
-          "date": "2026-12-03",
-          "resume": "Grâce à PhoneBox, créez votre alternative au Stream Deck ou au Xeneon Edge avec une tablette ou un smartphone Android piloté par Linux, Windows ou macOS. Le…"
-        },
-        {
-          "titre": "pCloud Pass : les pirates ont bien accédé aux coffres-forts chiffrés des utilisateurs",
-          "lien": "https://www.it-connect.fr/pcloud-pass-coffres-forts-chiffres-pirates/",
-          "source": "IT-Connect",
-          "date": "2026-12-03",
-          "resume": "pCloud reconnaît que les pirates ont pu accéder à une copie chiffrée des coffres-forts de pCloud Pass. Risques et mesures à prendre : voici l'essentiel. Le…"
+          "date": "2026-12-04",
+          "resume": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke…"
         }
       ]
     },
@@ -90,6 +90,13 @@
       "titre": "Intelligence artificielle",
       "titre_en": "Artificial intelligence",
       "articles": [
+        {
+          "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+          "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+          "source": "ActuIA",
+          "date": "2026-12-04",
+          "resume": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié…"
+        },
         {
           "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
           "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
@@ -103,13 +110,6 @@
           "source": "ActuIA",
           "date": "2026-12-01",
           "resume": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes…"
-        },
-        {
-          "titre": "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
-          "lien": "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
-          "source": "ActuIA",
-          "date": "2026-12-01",
-          "resume": "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du…"
         }
       ]
     }
