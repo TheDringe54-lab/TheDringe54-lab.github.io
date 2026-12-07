@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-05",
+  "mise_a_jour": "2026-12-07",
   "themes": [
     {
       "id": "cyber",
@@ -7,25 +7,25 @@
       "titre_en": "Cybersecurity",
       "articles": [
         {
+          "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+          "source": "CERT-FR",
+          "date": "2026-12-07",
+          "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM…"
+        },
+        {
+          "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+          "source": "CERT-FR",
+          "date": "2026-12-07",
+          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
+        },
+        {
           "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
           "source": "CERT-FR",
           "date": "2026-12-02",
           "resume": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des…"
-        },
-        {
-          "titre": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-          "source": "CERT-FR",
-          "date": "2026-11-30",
-          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
-        },
-        {
-          "titre": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-049/",
-          "source": "CERT-FR",
-          "date": "2026-11-23",
-          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
         }
       ]
     },
@@ -34,6 +34,13 @@
       "titre": "Linux & logiciel libre",
       "titre_en": "Linux & open source",
       "articles": [
+        {
+          "titre": "Revue de presse de l’April pour la semaine 49 de l’année 2026",
+          "lien": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-49-de-l-annee-2026",
+          "source": "LinuxFR",
+          "date": "2026-12-07",
+          "resume": "Cette revue de presse sur Internet fait partie du travail de veille mené par l’April dans le cadre de son action de défense et de promotion du logiciel libre…"
+        },
         {
           "titre": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
           "lien": "https://linuxfr.org/news/slitaz-5-1-rc1-un-bureau-complet-en-moins-de-100-mo-en-32-et-64-bits",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-12-03",
           "resume": "Depuis le 2 décembre 2026, XWiki SAS fait partie des autorités de numérotation CVE (CVE Numbering Authorities, ou CNA) rattachées à l'Agence de l'Union…"
-        },
-        {
-          "titre": "Virtum, des labs de machines virtuelles KVM décrits dans un fichier YAML",
-          "lien": "https://linuxfr.org/news/virtum-des-labs-de-machines-virtuelles-kvm-decrits-dans-un-fichier-yaml",
-          "source": "LinuxFR",
-          "date": "2026-12-03",
-          "resume": "Virtum est un logiciel libre (licence Apache-2.0) qui lance des machines virtuelles (VM) KVM sur un poste Linux, seules ou en « labs » de plusieurs machines…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Explorateur de fichiers lent sous Windows 11 : Microsoft met en cause des vérifications réseau et OneDrive",
-          "lien": "https://www.it-connect.fr/windows-11-explorateur-fichiers-lent-explication-microsoft/",
+          "titre": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
+          "lien": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
           "source": "IT-Connect",
-          "date": "2026-12-05",
-          "resume": "Microsoft explique pourquoi l'Explorateur de fichiers de Windows 11 se fige et dit avoir éliminé environ 80 % des causes de blocage. Voici l'essentiel à…"
+          "date": "2026-12-07",
+          "resume": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le…"
         },
         {
-          "titre": "Certificats TLS : Chrome ne fera plus confiance aux autorités de certification en P-256 dès le 15 mars 2027",
-          "lien": "https://www.it-connect.fr/chrome-certificats-tls-autorites-certification-p-256/",
+          "titre": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
+          "lien": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
           "source": "IT-Connect",
-          "date": "2026-12-04",
-          "resume": "Dès le 15 mars 2027, Chrome ne fera plus confiance aux certificats TLS émis par une autorité de certification en P-256. Voici comment vérifier vos sites. Le…"
+          "date": "2026-12-07",
+          "resume": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer…"
         },
         {
-          "titre": "Arke : l’alternative open source à l’Explorateur de Windows",
-          "lien": "https://www.it-connect.fr/arke-alternative-explorateur-fichiers-windows/",
+          "titre": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
+          "lien": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
           "source": "IT-Connect",
-          "date": "2026-12-04",
-          "resume": "Arke, explorateur de fichiers gratuit et open source pour Windows 10 et 11, promet de ne jamais se figer. Voici les fonctionnalités qu'il propose. Le post Arke…"
+          "date": "2026-12-07",
+          "resume": "L'agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe. Le…"
         }
       ]
     },
