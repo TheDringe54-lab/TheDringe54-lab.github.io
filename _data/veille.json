@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-07",
+  "mise_a_jour": "2026-12-08",
   "themes": [
     {
       "id": "cyber",
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Jonction au domaine hors ligne avec djoin : intégrer un PC Windows 11 à l’Active Directory",
-          "lien": "https://www.it-connect.fr/djoin-jonction-domaine-active-directory-hors-ligne-windows/",
+          "titre": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
+          "lien": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
           "source": "IT-Connect",
-          "date": "2026-12-07",
-          "resume": "Utilisez djoin.exe pour joindre un PC Windows 11 à un domaine Active Directory hors ligne, sans exposer de compte de jonction. Guide pas à pas et sécurité. Le…"
+          "date": "2026-12-08",
+          "resume": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud…"
         },
         {
-          "titre": "TeamViewer bloque les nouvelles connexions vers ses clients vulnérables, à cause d’une faille critique",
-          "lien": "https://www.it-connect.fr/teamviewer-faille-cve-2026-125690/",
+          "titre": "ibou : le moteur de recherche français et souverain ouvre à tous",
+          "lien": "https://www.it-connect.fr/ibou-moteur-recherche-francais/",
           "source": "IT-Connect",
-          "date": "2026-12-07",
-          "resume": "TeamViewer a corrigé une vulnérabilité critique (CVE-2026-125690) et filtré les connexions vers les clients vulnérables par précaution. Le post TeamViewer…"
+          "date": "2026-12-08",
+          "resume": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le…"
         },
         {
-          "titre": "L’IA qui répond au téléphone et appelle vos clients fonctionne désormais dans le standard",
-          "lien": "https://www.it-connect.fr/lia-qui-repond-au-telephone-et-appelle-vos-clients-fonctionne-desormais-dans-le-standard/",
+          "titre": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
+          "lien": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/",
           "source": "IT-Connect",
-          "date": "2026-12-07",
-          "resume": "L'agent vocal IA de Zadarma répond aux appels 24h/24, passe désormais des appels sortants depuis le CRM Teamsale et peut fonctionner avec Gemini en Europe. Le…"
+          "date": "2026-12-08",
+          "resume": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le…"
         }
       ]
     },
