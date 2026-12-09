@@ -1,11 +1,18 @@
 {
-  "mise_a_jour": "2026-12-08",
+  "mise_a_jour": "2026-12-09",
   "themes": [
     {
       "id": "cyber",
       "titre": "Cybersécurité",
       "titre_en": "Cybersecurity",
       "articles": [
+        {
+          "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
+          "source": "CERT-FR",
+          "date": "2026-12-09",
+          "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non…"
+        },
         {
           "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
@@ -19,13 +26,6 @@
           "source": "CERT-FR",
           "date": "2026-12-07",
           "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
-        },
-        {
-          "titre": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-          "source": "CERT-FR",
-          "date": "2026-12-02",
-          "resume": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des…"
         }
       ]
     },
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
-          "titre": "Revue de presse de l’April pour la semaine 49 de l’année 2026",
-          "lien": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-49-de-l-annee-2026",
+          "titre": "Dons aux associations, épisode 15",
+          "lien": "https://linuxfr.org/news/dons-aux-associations-episode-15",
           "source": "LinuxFR",
-          "date": "2026-12-07",
-          "resume": "Cette revue de presse sur Internet fait partie du travail de veille mené par l’April dans le cadre de son action de défense et de promotion du logiciel libre…"
+          "date": "2026-12-09",
+          "resume": "Cette dépêche est la quinzième de sa série, après celles de 2011 , 2013 , 2014 , 2015 , 2016 , 2017 , 2018 , 2019 , 2020 , 2021 , 2022 , 2023 , 2024 et 2025…"
         },
         {
-          "titre": "SliTaz 5.1-RC1 : un bureau complet en moins de 100 Mo, en 32 et 64 bits",
-          "lien": "https://linuxfr.org/news/slitaz-5-1-rc1-un-bureau-complet-en-moins-de-100-mo-en-32-et-64-bits",
+          "titre": "Grammalecte Android : un correcteur grammatical libre et hors ligne pour Android",
+          "lien": "https://linuxfr.org/news/grammalecte-android-un-correcteur-grammatical-libre-et-hors-ligne-pour-android",
           "source": "LinuxFR",
-          "date": "2026-12-04",
-          "resume": "SliTaz GNU/Linux, la petite distribution qui tourne entièrement en RAM, publie SliTaz 5.1-RC1, la release candidate de SliTaz 5.1 et la première nouvelle…"
+          "date": "2026-12-08",
+          "resume": "Grammalecte Android est une intégration libre, indépendante et non officielle du correcteur grammatical et typographique Grammalecte pour Android. La première…"
         },
         {
-          "titre": "XWiki et CryptPad : la gestion des identifiants CVE passe sous l'égide de l'ENISA",
-          "lien": "https://linuxfr.org/news/xwiki-et-cryptpad-la-gestion-des-identifiants-cve-passe-sous-l-egide-de-l-enisa",
+          "titre": "Nouveautés de décembre 2026 de la communauté Scenari",
+          "lien": "https://linuxfr.org/news/nouveautes-de-decembre-2026-de-la-communaute-scenari",
           "source": "LinuxFR",
-          "date": "2026-12-03",
-          "resume": "Depuis le 2 décembre 2026, XWiki SAS fait partie des autorités de numérotation CVE (CVE Numbering Authorities, ou CNA) rattachées à l'Agence de l'Union…"
+          "date": "2026-12-08",
+          "resume": "Scenari est un ensemble de logiciels open source dédiés à la production collaborative, publication et diffusion de documents multi-support . Vous rédigez une…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "NHN Cloud : des failles dans les pilotes NVIDIA exploitées pour pirater ses hyperviseurs",
-          "lien": "https://www.it-connect.fr/nhn-cloud-piratage-pilotes-nvidia/",
+          "titre": "Explorateur de Windows : 3 alternatives open source à découvrir",
+          "lien": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
           "source": "IT-Connect",
-          "date": "2026-12-08",
-          "resume": "Cyberattaque : le fournisseur cloud NHN Cloud a été piraté via des failles des pilotes GPU NVIDIA, des conteneurs jusqu'aux hyperviseurs. Le post NHN Cloud…"
+          "date": "2026-12-09",
+          "resume": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse. Le post…"
         },
         {
-          "titre": "ibou : le moteur de recherche français et souverain ouvre à tous",
-          "lien": "https://www.it-connect.fr/ibou-moteur-recherche-francais/",
+          "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
+          "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
           "source": "IT-Connect",
-          "date": "2026-12-08",
-          "resume": "Soutenu par Xavier Niel, ibou, le moteur de recherche français, est ouvert à tous avec son propre index du Web. Assez complet pour se passer de Google ? Le…"
+          "date": "2026-12-09",
+          "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post…"
         },
         {
-          "titre": "Black Friday prolongé chez GoDeal24 : dernière semaine pour Office 2024 Pro Plus à 21.27€ et Windows 11 Pro à 12.25€",
-          "lien": "https://www.it-connect.fr/bon-plan-godeal24-licences-microsoft-logiciels-os/",
+          "titre": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
+          "lien": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
           "source": "IT-Connect",
-          "date": "2026-12-08",
-          "resume": "GoDeal24 lance une nouvelle vente flash sur les licences Microsoft : Office 2021, Windows 11, Windows 10 LTSC, Windows Server 2025, et d'autres logiciels. Le…"
+          "date": "2026-12-09",
+          "resume": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le…"
         }
       ]
     },
@@ -91,25 +91,25 @@
       "titre_en": "Artificial intelligence",
       "articles": [
         {
-          "titre": "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
-          "lien": "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+          "titre": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
+          "lien": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
           "source": "ActuIA",
-          "date": "2026-12-04",
-          "resume": "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié…"
+          "date": "2026-12-09",
+          "resume": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un…"
         },
         {
-          "titre": "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
-          "lien": "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+          "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
+          "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
           "source": "ActuIA",
-          "date": "2026-12-03",
-          "resume": "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en…"
+          "date": "2026-12-09",
+          "resume": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount…"
         },
         {
-          "titre": "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
-          "lien": "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+          "titre": "ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI",
+          "lien": "https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/",
           "source": "ActuIA",
-          "date": "2026-12-01",
-          "resume": "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes…"
+          "date": "2026-12-09",
+          "resume": "Annoncé le 2 décembre, ChatGPTforce permet dès maintenant d'envoyer à OpenAI, depuis Data 360, les achats en ligne et hors ligne des clients d'une entreprise…"
         }
       ]
     }
