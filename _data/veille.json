@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-09",
+  "mise_a_jour": "2026-12-10",
   "themes": [
     {
       "id": "cyber",
@@ -7,25 +7,25 @@
       "titre_en": "Cybersecurity",
       "articles": [
         {
-          "titre": "Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
+          "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
+          "source": "CERT-FR",
+          "date": "2026-12-10",
+          "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un…"
+        },
+        {
+          "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
+          "source": "CERT-FR",
+          "date": "2026-12-09",
+          "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un…"
+        },
+        {
+          "titre": "[MàJ] Vulnérabilité dans Microsoft .NET (09 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
           "source": "CERT-FR",
           "date": "2026-12-09",
-          "resume": "Le 8 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-142748, surnommée NemesIIS. Celle-ci permet à un attaquant non…"
-        },
-        {
-          "titre": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
-          "source": "CERT-FR",
-          "date": "2026-12-07",
-          "resume": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM…"
-        },
-        {
-          "titre": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
-          "source": "CERT-FR",
-          "date": "2026-12-07",
-          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
+          "resume": "[Mise à jour du 10 décembre 2026] La vulnérabilité CVE-2026-142748 est activement exploitée. **[Publication initiale]** Le 8 décembre 2026, Microsoft a publié…"
         }
       ]
     },
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "videolighting : lire les vraies couleurs d'une vidéo, sur ses bords, dans un worker",
+          "lien": "https://linuxfr.org/news/videolighting-lire-les-vraies-couleurs-d-une-video-sur-ses-bords-dans-un-worker",
+          "source": "LinuxFR",
+          "date": "2026-12-10",
+          "resume": "videolighting est une bibliothèque JavaScript libre (licence MIT), sans dépendance, qui accorde la page aux couleurs de sa vidéo. Elle lit les couleurs d'une…"
+        },
+        {
+          "titre": "TERM-GTK4",
+          "lien": "https://linuxfr.org/news/term-gtk4",
+          "source": "LinuxFR",
+          "date": "2026-12-10",
+          "resume": "Je suis heureux de partager TermHX, un outil libre (MIT) que j’ai développé il y a plus de cinq ans pour répondre à un besoin spécifique : encapsuler des…"
+        },
+        {
           "titre": "Dons aux associations, épisode 15",
           "lien": "https://linuxfr.org/news/dons-aux-associations-episode-15",
           "source": "LinuxFR",
           "date": "2026-12-09",
           "resume": "Cette dépêche est la quinzième de sa série, après celles de 2011 , 2013 , 2014 , 2015 , 2016 , 2017 , 2018 , 2019 , 2020 , 2021 , 2022 , 2023 , 2024 et 2025…"
-        },
-        {
-          "titre": "Grammalecte Android : un correcteur grammatical libre et hors ligne pour Android",
-          "lien": "https://linuxfr.org/news/grammalecte-android-un-correcteur-grammatical-libre-et-hors-ligne-pour-android",
-          "source": "LinuxFR",
-          "date": "2026-12-08",
-          "resume": "Grammalecte Android est une intégration libre, indépendante et non officielle du correcteur grammatical et typographique Grammalecte pour Android. La première…"
-        },
-        {
-          "titre": "Nouveautés de décembre 2026 de la communauté Scenari",
-          "lien": "https://linuxfr.org/news/nouveautes-de-decembre-2026-de-la-communaute-scenari",
-          "source": "LinuxFR",
-          "date": "2026-12-08",
-          "resume": "Scenari est un ensemble de logiciels open source dédiés à la production collaborative, publication et diffusion de documents multi-support . Vous rédigez une…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Explorateur de Windows : 3 alternatives open source à découvrir",
-          "lien": "https://www.it-connect.fr/3-alternatives-explorateur-fichiers-windows/",
+          "titre": "UserLock : MFA sur Windows et contrôle des sessions Active Directory",
+          "lien": "https://www.it-connect.fr/userlock-mfa-sessions-active-directory/",
           "source": "IT-Connect",
-          "date": "2026-12-09",
-          "resume": "Files, Arke ou rustyfiles ? Découvrez ces trois explorateurs de fichiers open source pour Windows et leurs fonctions phares, au-delà de leur vitesse. Le post…"
+          "date": "2026-12-10",
+          "resume": "UserLock ajoute à l'Active Directory la limite de sessions simultanées, des restrictions d'accès, le MFA global y compris à l'ouverture de session Windows. Le…"
         },
         {
-          "titre": "NemesIIS et iis2bleed : deux failles exposent les serveurs Web IIS à une prise de contrôle à distance",
-          "lien": "https://www.it-connect.fr/nemesiis-iis2bleed-failles-iis-cve-2026-142748/",
+          "titre": "Cloudflare va couper son DNS 1.1.1.1 en Belgique le 2 janvier 2027 plutôt que de bloquer des sites pirates",
+          "lien": "https://www.it-connect.fr/cloudflare-dns-1-1-1-1-belgique-blocage/",
           "source": "IT-Connect",
-          "date": "2026-12-09",
-          "resume": "NemesIIS et iis2bleed : deux failles d'IIS peuvent mener à une exécution de code à distance sans authentification. Voici comment protéger vos serveurs. Le post…"
+          "date": "2026-12-10",
+          "resume": "Le 2 janvier 2027, Cloudflare coupera son DNS 1.1.1.1 en Belgique plutôt que de bloquer des sites pirates, à la suite d'une décision obtenue par DAZN. Le post…"
         },
         {
-          "titre": "Connecteur Microsoft 365 de Claude : Anthropic assouplit les règles le 9 décembre 2026",
-          "lien": "https://www.it-connect.fr/claude-connecteur-microsoft-365-outils-ecriture/",
+          "titre": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
+          "lien": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
           "source": "IT-Connect",
-          "date": "2026-12-09",
-          "resume": "Le 9 décembre 2026, Anthropic assouplit les outils d'écriture du connecteur Microsoft 365 de Claude (e-mails, agenda, Teams). Voici comment garder la main. Le…"
+          "date": "2026-12-10",
+          "resume": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code. Le post Lumo…"
         }
       ]
     },
@@ -91,25 +91,25 @@
       "titre_en": "Artificial intelligence",
       "articles": [
         {
-          "titre": "Deezer défend l'étiquetage de la musique IA avec un sondage Ipsos et ses propres données",
-          "lien": "https://www.actuia.com/actualite/deezer-defend-letiquetage-de-la-musique-ia-avec-un-sondage-ipsos-et-ses-propres-donnees/",
+          "titre": "WSP-Harness aide une IA à corriger un autre modèle en réécrivant directement ses poids",
+          "lien": "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directement-ses-poids/",
           "source": "ActuIA",
-          "date": "2026-12-09",
-          "resume": "D'après le volet français de la deuxième enquête Ipsos pour Deezer, paru le 17 novembre et diffusé en France le 8 décembre, 88 % des Français veulent un…"
+          "date": "2026-12-10",
+          "resume": "La programmation dans l'espace des poids, décrite par le MIT CSAIL le 2 novembre, consiste à faire corriger un modèle par un agent d'IA qui réécrit directement…"
         },
         {
-          "titre": "L'agent de Meta arrive sur les sites marchands français sans toujours se signaler",
-          "lien": "https://www.actuia.com/actualite/lagent-de-meta-arrive-sur-les-sites-marchands-francais-sans-toujours-se-signaler/",
+          "titre": "Meta FAIR reconstruit l'image, le son et les dialogues de films à partir de l'IRM",
+          "lien": "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
           "source": "ActuIA",
-          "date": "2026-12-09",
-          "resume": "Meta a ouvert Muse, son agent d'IA, aux majeurs de l'Union européenne le 7 décembre 2026, en citant dix partenaires français, dont Carrefour, Fnac, Cdiscount…"
+          "date": "2026-12-10",
+          "resume": "Brain Perception Decoder, publié le 10 décembre par Meta FAIR avec l'ENS, l'Inserm, Inria et le CEA, s'appuie sur une version IRM d'Universal Brain Model…"
         },
         {
-          "titre": "ChatGPTforce branche le CRM Salesforce sur la régie publicitaire d'OpenAI",
-          "lien": "https://www.actuia.com/actualite/chatgptforce-branche-le-crm-salesforce-sur-la-regie-publicitaire-dopenai/",
+          "titre": "Les agents d'IA n'ont pas inventé le « neuralese » dont parle Microsoft",
+          "lien": "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
           "source": "ActuIA",
-          "date": "2026-12-09",
-          "resume": "Annoncé le 2 décembre, ChatGPTforce permet dès maintenant d'envoyer à OpenAI, depuis Data 360, les achats en ligne et hors ligne des clients d'une entreprise…"
+          "date": "2026-12-10",
+          "resume": "Le 8 décembre, Brad Smith, président de Microsoft, a écrit que des agents d'IA communiquent en « neuralese », sans exemple ni modèle nommé, dans un texte qui…"
         }
       ]
     }
