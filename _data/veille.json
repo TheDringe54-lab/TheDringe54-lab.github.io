@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-11",
+  "mise_a_jour": "2026-12-12",
   "themes": [
     {
       "id": "cyber",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "Je soutiens l'April, j'adopte un lama !",
+          "lien": "https://linuxfr.org/news/je-soutiens-l-april-j-adopte-un-lama",
+          "source": "LinuxFR",
+          "date": "2026-12-12",
+          "resume": "2026 marque les 30 ans de promotion et de défense du logiciel libre pour l'April. Alors même si, comme d'autres associations, nous (NdM: l'April donc)…"
+        },
+        {
+          "titre": "Sortie du noyau Linux 7.3",
+          "lien": "https://linuxfr.org/news/sortie-du-noyau-linux-7-3",
+          "source": "LinuxFR",
+          "date": "2026-12-12",
+          "resume": "Linus Torvalds a annoncé la sortie de Linux 7.3 le 18 octobre 2026, après sept versions candidates. Un programme qui fabrique des miniatures peut désormais…"
+        },
+        {
           "titre": "🪶 Les journaux LinuxFr.org les mieux notés de novembre 2026",
           "lien": "https://linuxfr.org/news/les-journaux-linuxfr-org-les-mieux-notes-de-novembre-2026",
           "source": "LinuxFR",
           "date": "2026-12-11",
           "resume": "LinuxFr.org propose des dépêches et articles, soumis par tout un chacun, puis revus et corrigés par l’équipe de modération avant publication. C’est la partie…"
-        },
-        {
-          "titre": "videolighting : lire les vraies couleurs d'une vidéo, sur ses bords, dans un worker",
-          "lien": "https://linuxfr.org/news/videolighting-lire-les-vraies-couleurs-d-une-video-sur-ses-bords-dans-un-worker",
-          "source": "LinuxFR",
-          "date": "2026-12-10",
-          "resume": "videolighting est une bibliothèque JavaScript libre (licence MIT), sans dépendance, qui accorde la page aux couleurs de sa vidéo. Elle lit les couleurs d'une…"
-        },
-        {
-          "titre": "TERM-GTK4",
-          "lien": "https://linuxfr.org/news/term-gtk4",
-          "source": "LinuxFR",
-          "date": "2026-12-10",
-          "resume": "Je suis heureux de partager TermHX, un outil libre (MIT) que j’ai développé il y a plus de cinq ans pour répondre à un besoin spécifique : encapsuler des…"
         }
       ]
     },
