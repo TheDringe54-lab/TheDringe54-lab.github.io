@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-12",
+  "mise_a_jour": "2026-12-13",
   "themes": [
     {
       "id": "cyber",
@@ -35,6 +35,13 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "Agenda du Libre pour la semaine 51 de l'année 2026",
+          "lien": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-51-de-l-annee-2026",
+          "source": "LinuxFR",
+          "date": "2026-12-13",
+          "resume": "Calendrier Web, regroupant des événements liés au Libre (logiciel, salon, atelier, install party , conférence), annoncés par leurs organisateurs. Voici un…"
+        },
+        {
           "titre": "Je soutiens l'April, j'adopte un lama !",
           "lien": "https://linuxfr.org/news/je-soutiens-l-april-j-adopte-un-lama",
           "source": "LinuxFR",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-12-12",
           "resume": "Linus Torvalds a annoncé la sortie de Linux 7.3 le 18 octobre 2026, après sept versions candidates. Un programme qui fabrique des miniatures peut désormais…"
-        },
-        {
-          "titre": "🪶 Les journaux LinuxFr.org les mieux notés de novembre 2026",
-          "lien": "https://linuxfr.org/news/les-journaux-linuxfr-org-les-mieux-notes-de-novembre-2026",
-          "source": "LinuxFR",
-          "date": "2026-12-11",
-          "resume": "LinuxFr.org propose des dépêches et articles, soumis par tout un chacun, puis revus et corrigés par l’équipe de modération avant publication. C’est la partie…"
         }
       ]
     },
@@ -91,6 +91,13 @@
       "titre_en": "Artificial intelligence",
       "articles": [
         {
+          "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
+          "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+          "source": "ActuIA",
+          "date": "2026-12-13",
+          "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude…"
+        },
+        {
           "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
           "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
           "source": "ActuIA",
@@ -103,13 +110,6 @@
           "source": "ActuIA",
           "date": "2026-12-11",
           "resume": "Nscale a annoncé le 9 décembre l'arrêt par étapes du chantier du bâtiment qu'elle construit pour Anthropic en Virginie-Occidentale, faute d'avoir bouclé son…"
-        },
-        {
-          "titre": "Le DMA impose à AWS et Azure des règles sur les données de leurs clients",
-          "lien": "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
-          "source": "ActuIA",
-          "date": "2026-12-11",
-          "resume": "La Commission européenne a désigné Amazon et Microsoft, pour AWS et Azure, contrôleurs d'accès au titre du DMA le 8 décembre 2026 ; les deux groupes ont…"
         }
       ]
     }
