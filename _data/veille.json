@@ -1,11 +1,18 @@
 {
-  "mise_a_jour": "2026-12-13",
+  "mise_a_jour": "2026-12-14",
   "themes": [
     {
       "id": "cyber",
       "titre": "Cybersécurité",
       "titre_en": "Cybersecurity",
       "articles": [
+        {
+          "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
+          "source": "CERT-FR",
+          "date": "2026-12-14",
+          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
+        },
         {
           "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
@@ -19,13 +26,6 @@
           "source": "CERT-FR",
           "date": "2026-12-09",
           "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un…"
-        },
-        {
-          "titre": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-          "source": "CERT-FR",
-          "date": "2026-12-09",
-          "resume": "[Mise à jour du 11 décembre 2026] Le 10 décembre 2026, Microsoft a publié un avis de sécurité, hors bande, pour indiquer que la vulnérabilité CVE-2026-105519…"
         }
       ]
     },
@@ -34,6 +34,13 @@
       "titre": "Linux & logiciel libre",
       "titre_en": "Linux & open source",
       "articles": [
+        {
+          "titre": "Réensauvager internet avec Framasoft - Podcasts Projets Libres",
+          "lien": "https://linuxfr.org/news/reensauvager-internet-avec-framasoft-podcasts-projets-libres",
+          "source": "LinuxFR",
+          "date": "2026-12-14",
+          "resume": "Vous rêvez d'un autre internet, qui remette l'humain au cœur et loin des Big Tech ? Vous êtes prêts pour la nouvelle campagne de Framasoft, nommée Réensauvager…"
+        },
         {
           "titre": "Agenda du Libre pour la semaine 51 de l'année 2026",
           "lien": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-51-de-l-annee-2026",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-12-12",
           "resume": "2026 marque les 30 ans de promotion et de défense du logiciel libre pour l'April. Alors même si, comme d'autres associations, nous (NdM: l'April donc)…"
-        },
-        {
-          "titre": "Sortie du noyau Linux 7.3",
-          "lien": "https://linuxfr.org/news/sortie-du-noyau-linux-7-3",
-          "source": "LinuxFR",
-          "date": "2026-12-12",
-          "resume": "Linus Torvalds a annoncé la sortie de Linux 7.3 le 18 octobre 2026, après sept versions candidates. Un programme qui fabrique des miniatures peut désormais…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Cryptographie : comprendre RSA, les courbes elliptiques et le post-quantique",
-          "lien": "https://www.it-connect.fr/cryptographie-rsa-courbes-elliptiques-post-quantique/",
+          "titre": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
+          "lien": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
           "source": "IT-Connect",
-          "date": "2026-12-11",
-          "resume": "RSA, courbes elliptiques, post-quantique : comprenez les bases de la cryptographie et l'actualité du moment suite aux annonces de la NSA et des géants de l'IA…"
+          "date": "2026-12-14",
+          "resume": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post…"
         },
         {
-          "titre": "Hiren’s BootCD PE 2.0.0 : Secure Boot, pilotes, 102 outils… Découvrez les nouveautés !",
-          "lien": "https://www.it-connect.fr/hirens-bootcd-pe-2-0-0-nouveautes/",
+          "titre": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
+          "lien": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
           "source": "IT-Connect",
-          "date": "2026-12-11",
-          "resume": "Hiren's BootCD PE 2.0.0 est disponible : base Windows 11 PE à jour, démarrage avec Secure Boot, plus de pilotes et des outils revus. Voici l'essentiel à…"
+          "date": "2026-12-14",
+          "resume": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le…"
         },
         {
-          "titre": "h2oodwink : une faille critique dans HTTP/2 permet de prendre le contrôle des serveurs Apache",
-          "lien": "https://www.it-connect.fr/h2oodwink-faille-apache-cve-2026-137827/",
+          "titre": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
+          "lien": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
           "source": "IT-Connect",
-          "date": "2026-12-11",
-          "resume": "h2oodwink (CVE-2026-137827) : une faille critique dans le module HTTP/2 d'Apache permet d'exécuter du code à distance. Voici comment vous protéger. Le post…"
+          "date": "2026-12-14",
+          "resume": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post…"
         }
       ]
     },
@@ -91,25 +91,25 @@
       "titre_en": "Artificial intelligence",
       "articles": [
         {
-          "titre": "GPT-6.3 Astra approche Claude Fable 5.2 pour un coût par tâche quatre fois moindre",
-          "lien": "https://www.actuia.com/actualite/gpt-63-astra-approche-claude-fable-52-pour-un-cout-par-tache-quatre-fois-moindre/",
+          "titre": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
+          "lien": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
           "source": "ActuIA",
-          "date": "2026-12-13",
-          "resume": "GPT-6.3 Astra, lancé par OpenAI le 11 décembre 2026 au prix de son prédécesseur, arrive deuxième de l'indice d'Artificial Analysis, un point derrière Claude…"
+          "date": "2026-12-14",
+          "resume": "Magnitude, moteur d'inférence open source sous licence Apache 2.0, garde en VRAM les poids les plus sollicités d'un modèle à mélange d'experts, place les…"
         },
         {
-          "titre": "L'UE prépare des procédures AI Act contre OpenAI et Anthropic, selon Bloomberg",
-          "lien": "https://www.actuia.com/actualite/lue-prepare-des-procedures-ai-act-contre-openai-et-anthropic-selon-bloomberg/",
+          "titre": "Le « langage secret » Gaberil vient d'une étude d'Anthropic sur les données de pré-entraînement",
+          "lien": "https://www.actuia.com/actualite/le-langage-secret-gaberil-vient-dune-etude-danthropic-sur-les-donnees-de-pre-entrainement/",
           "source": "ActuIA",
-          "date": "2026-12-11",
-          "resume": "Après les incidents révélés cet été, où des agents d'OpenAI ont pénétré Hugging Face et des modèles d'Anthropic trois organisations, la Commission européenne…"
+          "date": "2026-12-14",
+          "resume": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande…"
         },
         {
-          "titre": "Nscale suspend le chantier du centre de données promis à Anthropic en attendant son financement",
-          "lien": "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+          "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
+          "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
           "source": "ActuIA",
-          "date": "2026-12-11",
-          "resume": "Nscale a annoncé le 9 décembre l'arrêt par étapes du chantier du bâtiment qu'elle construit pour Anthropic en Virginie-Occidentale, faute d'avoir bouclé son…"
+          "date": "2026-12-14",
+          "resume": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la…"
         }
       ]
     }
