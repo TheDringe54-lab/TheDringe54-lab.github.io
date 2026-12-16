@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-14",
+  "mise_a_jour": "2026-12-16",
   "themes": [
     {
       "id": "cyber",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "🏆 Meilleures contributions LinuxFr.org : les primées de novembre 2026",
+          "lien": "https://linuxfr.org/news/meilleures-contributions-linuxfr-org-les-primees-de-novembre-2026",
+          "source": "LinuxFR",
+          "date": "2026-12-15",
+          "resume": "Nous continuons sur notre lancée de récompenser celles et ceux qui chaque mois contribuent au site LinuxFr.org (dépêches, commentaires, logo, journaux…"
+        },
+        {
+          "titre": "Au café libre - « Libre à vous ! » du 1er décembre 2026 - Podcasts et références",
+          "lien": "https://linuxfr.org/news/au-cafe-libre-libre-a-vous-du-1er-decembre-2026-podcasts-et-references",
+          "source": "LinuxFR",
+          "date": "2026-12-15",
+          "resume": "291e émission « Libre à vous ! » de l’April. Podcast et programme : Au café libre : rendez-vous mensuel pour discuter des actualités autour du logiciel libre…"
+        },
+        {
           "titre": "Réensauvager internet avec Framasoft - Podcasts Projets Libres",
           "lien": "https://linuxfr.org/news/reensauvager-internet-avec-framasoft-podcasts-projets-libres",
           "source": "LinuxFR",
           "date": "2026-12-14",
           "resume": "Vous rêvez d'un autre internet, qui remette l'humain au cœur et loin des Big Tech ? Vous êtes prêts pour la nouvelle campagne de Framasoft, nommée Réensauvager…"
-        },
-        {
-          "titre": "Agenda du Libre pour la semaine 51 de l'année 2026",
-          "lien": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-51-de-l-annee-2026",
-          "source": "LinuxFR",
-          "date": "2026-12-13",
-          "resume": "Calendrier Web, regroupant des événements liés au Libre (logiciel, salon, atelier, install party , conférence), annoncés par leurs organisateurs. Voici un…"
-        },
-        {
-          "titre": "Je soutiens l'April, j'adopte un lama !",
-          "lien": "https://linuxfr.org/news/je-soutiens-l-april-j-adopte-un-lama",
-          "source": "LinuxFR",
-          "date": "2026-12-12",
-          "resume": "2026 marque les 30 ans de promotion et de défense du logiciel libre pour l'April. Alors même si, comme d'autres associations, nous (NdM: l'April donc)…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "iLovePDF victime d’une cyberattaque : les noms et adresses e-mail d’utilisateurs ont pu être volés",
-          "lien": "https://www.it-connect.fr/ilovepdf-cyberattaque-noms-adresses-email/",
+          "titre": "Synology DP340 : comment sauvegarder Proxmox VE avec ActiveProtect ?",
+          "lien": "https://www.it-connect.fr/synology-dp340-sauvegarde-proxmox-ve-activeprotect/",
           "source": "IT-Connect",
-          "date": "2026-12-14",
-          "resume": "iLovePDF confirme une cyberattaque survenue le 3 décembre 2026 : noms, prénoms et e-mails d'utilisateurs ont pu être copiés. Voici ce que l'on sait. Le post…"
+          "date": "2026-12-15",
+          "resume": "Sauvegarde Proxmox VE avec l'appliance Synology DP340 : préparation de l'hôte, compte de service, ajout dans ActiveProtect, première sauvegarde et limites. Le…"
         },
         {
-          "titre": "SoftSeal : une faille Microsoft 365 a permis d’envoyer des e-mails de phishing au nom de 101 marques",
-          "lien": "https://www.it-connect.fr/softseal-faille-microsoft-365-phishing/",
+          "titre": "Hotd0g : cette faille zero-day permet à une app iPhone d’accéder aux données des autres applications",
+          "lien": "https://www.it-connect.fr/hotd0g-faille-zero-day-ios-iphone/",
           "source": "IT-Connect",
-          "date": "2026-12-14",
-          "resume": "SoftSeal : une faille de Microsoft 365 a permis d'usurper 101 marques dans des e-mails de phishing validés par SPF et DMARC. Voici ce qu'il faut savoir. Le…"
+          "date": "2026-12-15",
+          "resume": "Hotd0g, une faille zero-day d'iOS publiée sur GitHub, permet à une app de lire et modifier les données des autres sur iPhone et iPad. Voici ce que l'on sait…"
         },
         {
-          "titre": "Proxmox VE : créer un modèle Windows Server 2025 avec Sysprep et Cloudbase-Init",
-          "lien": "https://www.it-connect.fr/proxmox-modele-windows-server-cloudbase-init/",
+          "titre": "Microsoft Teams : Rusty Teams, le client open source qui tourne même sous Linux",
+          "lien": "https://www.it-connect.fr/rusty-teams-client-teams-open-source-rust/",
           "source": "IT-Connect",
-          "date": "2026-12-14",
-          "resume": "Créez un modèle Windows Server 2025 sur Proxmox VE avec Sysprep et Cloudbase-Init, puis déployez des serveurs prêts à l'emploi et joints au domaine AD. Le post…"
+          "date": "2026-12-15",
+          "resume": "Rusty Teams est un client Microsoft Teams open source en Rust, pour Windows, Linux et macOS, qui se passe du consentement administrateur. Le post Microsoft…"
         }
       ]
     },
@@ -90,6 +90,13 @@
       "titre": "Intelligence artificielle",
       "titre_en": "Artificial intelligence",
       "articles": [
+        {
+          "titre": "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+          "lien": "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+          "source": "ActuIA",
+          "date": "2026-12-15",
+          "resume": "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses…"
+        },
         {
           "titre": "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
           "lien": "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
@@ -103,13 +110,6 @@
           "source": "ActuIA",
           "date": "2026-12-14",
           "resume": "Une étude d'Anthropic du 9 décembre 2026 cherche dans les données de pré-entraînement l'origine de comportements hostiles de ses modèles : une commande…"
-        },
-        {
-          "titre": "Pourquoi l'industrie de l'IA passe par les puces de Nvidia",
-          "lien": "https://www.actuia.com/actualite/pourquoi-lindustrie-de-lia-passe-par-les-puces-de-nvidia/",
-          "source": "ActuIA",
-          "date": "2026-12-14",
-          "resume": "Nvidia tire 93 % de son chiffre d'affaires des centres de données. Vingt ans de code d'IA se sont écrits pour CUDA, son logiciel présenté en 2006, et la…"
         }
       ]
     }
