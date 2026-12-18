@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-17",
+  "mise_a_jour": "2026-12-18",
   "themes": [
     {
       "id": "cyber",
@@ -7,25 +7,25 @@
       "titre_en": "Cybersecurity",
       "articles": [
         {
+          "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
+          "source": "CERT-FR",
+          "date": "2026-12-17",
+          "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure…"
+        },
+        {
+          "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+          "source": "CERT-FR",
+          "date": "2026-12-17",
+          "resume": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant…"
+        },
+        {
           "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
           "source": "CERT-FR",
           "date": "2026-12-14",
           "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
-        },
-        {
-          "titre": "Vulnérabilité dans Cisco Secure Email Gateway (10 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-022/",
-          "source": "CERT-FR",
-          "date": "2026-12-10",
-          "resume": "Le 9 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131530. Celle-ci affecte Secure Email Gateway et permet à un…"
-        },
-        {
-          "titre": "Vulnérabilité dans Fortinet FortiManager et FortiAnalyzer (09 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-021/",
-          "source": "CERT-FR",
-          "date": "2026-12-09",
-          "resume": "Le 09 décembre 2026, Fortinet a publié un avis de sécurité relatif à la vulnérabilité CVE-2026-147577 affectant FortiManager et FortiAnalyzer. Elle permet à un…"
         }
       ]
     },
@@ -34,6 +34,13 @@
       "titre": "Linux & logiciel libre",
       "titre_en": "Linux & open source",
       "articles": [
+        {
+          "titre": "OpenProfalux : piloter ses volets roulants radio en local depuis Home Assistant, avec un ESP32 et un CC1101",
+          "lien": "https://linuxfr.org/news/openprofalux-piloter-ses-volets-roulants-radio-en-local-depuis-home-assistant-avec-un-esp32-et-un-cc1101",
+          "source": "LinuxFR",
+          "date": "2026-12-18",
+          "resume": "OpenProfalux est un firmware libre (licence MIT) pour ESP32 et module radio CC1101. Il pilote les volets roulants Profalux (868 MHz) depuis Home Assistant, en…"
+        },
         {
           "titre": "Halte à l'Obsolescence Programmée : « Libre à vous ! » du 8 décembre 2026 - Podcasts et références",
           "lien": "https://linuxfr.org/news/halte-a-l-obsolescence-programmee-libre-a-vous-du-8-decembre-2026-podcasts-et-references",
@@ -47,13 +54,6 @@
           "source": "LinuxFR",
           "date": "2026-12-16",
           "resume": "Le Plustek OpticBook 4800 est un scanner spécialisé dans la numérisation de livres, dont la conception permet de numériser les pages au plus près de la…"
-        },
-        {
-          "titre": "🏆 Meilleures contributions LinuxFr.org : les primées de novembre 2026",
-          "lien": "https://linuxfr.org/news/meilleures-contributions-linuxfr-org-les-primees-de-novembre-2026",
-          "source": "LinuxFR",
-          "date": "2026-12-15",
-          "resume": "Nous continuons sur notre lancée de récompenser celles et ceux qui chaque mois contribuent au site LinuxFr.org (dépêches, commentaires, logo, journaux…"
         }
       ]
     },
@@ -62,6 +62,13 @@
       "titre": "Systèmes & réseaux",
       "titre_en": "Systems & networks",
       "articles": [
+        {
+          "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+          "source": "IT-Connect",
+          "date": "2026-12-17",
+          "resume": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post…"
+        },
         {
           "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
           "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
@@ -75,13 +82,6 @@
           "source": "IT-Connect",
           "date": "2026-12-17",
           "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger…"
-        },
-        {
-          "titre": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
-          "lien": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
-          "source": "IT-Connect",
-          "date": "2026-12-17",
-          "resume": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait. Le post…"
         }
       ]
     },
@@ -90,6 +90,13 @@
       "titre": "Intelligence artificielle",
       "titre_en": "Artificial intelligence",
       "articles": [
+        {
+          "titre": "Les agents d'IA coûtent plus que prévu à trois grandes entreprises sur quatre",
+          "lien": "https://www.actuia.com/actualite/les-agents-dia-coutent-plus-que-prevu-a-trois-grandes-entreprises-sur-quatre/",
+          "source": "ActuIA",
+          "date": "2026-12-18",
+          "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA…"
+        },
         {
           "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
           "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
@@ -103,13 +110,6 @@
           "source": "ActuIA",
           "date": "2026-12-16",
           "resume": "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python…"
-        },
-        {
-          "titre": "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
-          "lien": "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
-          "source": "ActuIA",
-          "date": "2026-12-16",
-          "resume": "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de…"
         }
       ]
     }
