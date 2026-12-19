@@ -1,11 +1,18 @@
 {
-  "mise_a_jour": "2026-12-18",
+  "mise_a_jour": "2026-12-19",
   "themes": [
     {
       "id": "cyber",
       "titre": "Cybersécurité",
       "titre_en": "Cybersecurity",
       "articles": [
+        {
+          "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
+          "source": "CERT-FR",
+          "date": "2026-12-18",
+          "resume": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié…"
+        },
         {
           "titre": "Vulnérabilité dans Cisco ASA et FTD (17 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-023/",
@@ -19,13 +26,6 @@
           "source": "CERT-FR",
           "date": "2026-12-17",
           "resume": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant…"
-        },
-        {
-          "titre": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-          "source": "CERT-FR",
-          "date": "2026-12-14",
-          "resume": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas…"
         }
       ]
     },
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "FADAcore, Local First Software",
+          "lien": "https://linuxfr.org/news/fadacore-local-first-software",
+          "source": "LinuxFR",
+          "date": "2026-12-19",
+          "resume": "Je voudrais vous présenter le logiciel FADAcore et les raisons politiques qui ont motivé son développement. FADAcore est unenvironnement de dév SQL et un…"
+        },
+        {
+          "titre": "MEM Courrier 26.10 : double authentification, module RGPD et IA sur site",
+          "lien": "https://linuxfr.org/news/mem-courrier-26-10-double-authentification-module-rgpd-et-ia-sur-site",
+          "source": "LinuxFR",
+          "date": "2026-12-19",
+          "resume": "Nous, Edissyum Consulting, publions la version 26.10 de MEM Courrier, notre logiciel libre de gestion électronique du courrier (GEC). Cette version ajoute…"
+        },
+        {
           "titre": "OpenProfalux : piloter ses volets roulants radio en local depuis Home Assistant, avec un ESP32 et un CC1101",
           "lien": "https://linuxfr.org/news/openprofalux-piloter-ses-volets-roulants-radio-en-local-depuis-home-assistant-avec-un-esp32-et-un-cc1101",
           "source": "LinuxFR",
           "date": "2026-12-18",
           "resume": "OpenProfalux est un firmware libre (licence MIT) pour ESP32 et module radio CC1101. Il pilote les volets roulants Profalux (868 MHz) depuis Home Assistant, en…"
-        },
-        {
-          "titre": "Halte à l'Obsolescence Programmée : « Libre à vous ! » du 8 décembre 2026 - Podcasts et références",
-          "lien": "https://linuxfr.org/news/halte-a-l-obsolescence-programmee-libre-a-vous-du-8-decembre-2026-podcasts-et-references",
-          "source": "LinuxFR",
-          "date": "2026-12-17",
-          "resume": "292e émission « Libre à vous ! » de l’April. Podcast et programme : Sujet principal : échange avec Halte à l’Obsolescence Programmée sur son actualité : un…"
-        },
-        {
-          "titre": "Plustek OpticBook 4800 : un pilote libre pour Linux et une application de numérisation de livres",
-          "lien": "https://linuxfr.org/news/plustek-opticbook-4800-un-pilote-libre-pour-linux-et-une-application-de-numerisation-de-livres",
-          "source": "LinuxFR",
-          "date": "2026-12-16",
-          "resume": "Le Plustek OpticBook 4800 est un scanner spécialisé dans la numérisation de livres, dont la conception permet de numériser les pages au plus près de la…"
         }
       ]
     },
