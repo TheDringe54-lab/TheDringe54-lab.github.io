@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-19",
+  "mise_a_jour": "2026-12-20",
   "themes": [
     {
       "id": "cyber",
@@ -39,7 +39,7 @@
           "lien": "https://linuxfr.org/news/fadacore-local-first-software",
           "source": "LinuxFR",
           "date": "2026-12-19",
-          "resume": "Je voudrais vous présenter le logiciel FADAcore et les raisons politiques qui ont motivé son développement. FADAcore est unenvironnement de dév SQL et un…"
+          "resume": "Je voudrais vous présenter le logiciel FADAcore et les raisons politiques qui ont motivé son développement. FADAcore est un environnement de dév SQL et un…"
         },
         {
           "titre": "MEM Courrier 26.10 : double authentification, module RGPD et IA sur site",
