@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-21",
+  "mise_a_jour": "2026-12-22",
   "themes": [
     {
       "id": "cyber",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "La genèse du 64 bits et de la chaîne de compilation moderne au sein de SliTaz",
+          "lien": "https://linuxfr.org/news/la-genese-du-64-bits-et-de-la-chaine-de-compilation-moderne-au-sein-de-slitaz",
+          "source": "LinuxFR",
+          "date": "2026-12-22",
+          "resume": "Alors que SliTaz (NdM : une distribution linux ultralégère fournissant un environnement graphique) vient de sortir de sa version 5.1 après des années en…"
+        },
+        {
+          "titre": "Passer de Windows à Linux Mint : ce que la version 27 change quand on accompagne des débutants",
+          "lien": "https://linuxfr.org/news/passer-de-windows-a-linux-mint-ce-que-la-version-27-change-quand-on-accompagne-des-debutants",
+          "source": "LinuxFR",
+          "date": "2026-12-22",
+          "resume": "Linux Mint 27 « Adrien » est sortie le 18 décembre 2026. Son nouvel installateur est plus simple pour remplacer Windows, mais il ne propose plus de s’installer…"
+        },
+        {
           "titre": "Agenda du Libre pour la semaine 52 de l'année 2026",
           "lien": "https://linuxfr.org/news/agenda-du-libre-pour-la-semaine-52-de-l-annee-2026-308fec10-ec81-4c2f-b5f6-4f4eeaefa3e0",
           "source": "LinuxFR",
           "date": "2026-12-20",
           "resume": "Calendrier Web, regroupant des événements liés au Libre (logiciel, salon, atelier, install party , conférence), annoncés par leurs organisateurs. Voici un…"
-        },
-        {
-          "titre": "FADAcore, Local First Software",
-          "lien": "https://linuxfr.org/news/fadacore-local-first-software",
-          "source": "LinuxFR",
-          "date": "2026-12-19",
-          "resume": "Je voudrais vous présenter le logiciel FADAcore et les raisons politiques qui ont motivé son développement. FADAcore est un environnement de dév SQL et un…"
-        },
-        {
-          "titre": "MEM Courrier 26.10 : double authentification, module RGPD et IA sur site",
-          "lien": "https://linuxfr.org/news/mem-courrier-26-10-double-authentification-module-rgpd-et-ia-sur-site",
-          "source": "LinuxFR",
-          "date": "2026-12-19",
-          "resume": "Nous, Edissyum Consulting, publions la version 26.10 de MEM Courrier, notre logiciel libre de gestion électronique du courrier (GEC). Cette version ajoute…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
-          "lien": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+          "titre": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
+          "lien": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
           "source": "IT-Connect",
-          "date": "2026-12-17",
-          "resume": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir. Le post…"
+          "date": "2026-12-22",
+          "resume": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc. Le…"
         },
         {
-          "titre": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
-          "lien": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+          "titre": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
+          "lien": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
           "source": "IT-Connect",
-          "date": "2026-12-17",
-          "resume": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA. Le post…"
+          "date": "2026-12-22",
+          "resume": "Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point ! Le…"
         },
         {
-          "titre": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
-          "lien": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+          "titre": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
+          "lien": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
           "source": "IT-Connect",
-          "date": "2026-12-17",
-          "resume": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger…"
+          "date": "2026-12-22",
+          "resume": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post…"
         }
       ]
     },
