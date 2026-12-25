@@ -1,11 +1,18 @@
 {
-  "mise_a_jour": "2026-12-24",
+  "mise_a_jour": "2026-12-25",
   "themes": [
     {
       "id": "cyber",
       "titre": "Cybersécurité",
       "titre_en": "Cybersecurity",
       "articles": [
+        {
+          "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+          "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+          "source": "CERT-FR",
+          "date": "2026-12-24",
+          "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29…"
+        },
         {
           "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
@@ -19,13 +26,6 @@
           "source": "CERT-FR",
           "date": "2026-12-17",
           "resume": "Le 16 décembre 2026, Cisco a publié un avis de sécurité concernant la vulnérabilité CVE-2026-131524. Celle-ci se trouve dans le serveur Web du VPN de Secure…"
-        },
-        {
-          "titre": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
-          "lien": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
-          "source": "CERT-FR",
-          "date": "2026-12-17",
-          "resume": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant…"
         }
       ]
     },
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "Mitoyen, un logiciel libre pour les syndics bénévoles de petites copropriétés",
+          "lien": "https://linuxfr.org/news/mitoyen-un-logiciel-libre-pour-les-syndics-benevoles-de-petites-coproprietes",
+          "source": "LinuxFR",
+          "date": "2026-12-24",
+          "resume": "En France, une copropriété peut être gérée par l'un de ses copropriétaires, sans rémunération : c'est le syndic bénévole . Il a les mêmes obligations légales…"
+        },
+        {
+          "titre": "Sortie de Tryton 8.2",
+          "lien": "https://linuxfr.org/news/sortie-de-tryton-8-2",
+          "source": "LinuxFR",
+          "date": "2026-12-24",
+          "resume": "Le 6 octobre 2026 est sortie la version 8.2 de Tryton , le progiciel de gestion intégré modulaire et multiplateforme. lien nᵒ 1 : Annonce lien nᵒ 2 : Dépêche…"
+        },
+        {
           "titre": "BiblioGenius : cataloguez et faites circuler vos livres librement",
           "lien": "https://linuxfr.org/news/bibliogenius-cataloguez-et-faites-circuler-vos-livres-librement",
           "source": "LinuxFR",
           "date": "2026-12-24",
           "resume": "Vous avez prêté un livre, mais à qui ? BiblioGenius est une application libre (AGPL-3.0) pour cataloguer ses livres et les faire circuler entre proches, avec…"
-        },
-        {
-          "titre": "Au cœur de l'April - « Libre à vous ! » du 15 décembre 2026 - Podcasts et références",
-          "lien": "https://linuxfr.org/news/au-coeur-de-l-april-libre-a-vous-du-15-decembre-2026-podcasts-et-references",
-          "source": "LinuxFR",
-          "date": "2026-12-24",
-          "resume": "293ème émission Libre à vous ! de l’April. Podcast et programme : sujet principal : Au cœur de l’April : des personnes actives au sein de l’association…"
-        },
-        {
-          "titre": "SliTaz 5.1 : le retour d'une version stable, bureau complet en moins de 100 Mo",
-          "lien": "https://linuxfr.org/news/slitaz-5-1-le-retour-d-une-version-stable-bureau-complet-en-moins-de-100-mo",
-          "source": "LinuxFR",
-          "date": "2026-12-23",
-          "resume": "SliTaz GNU/Linux, la petite distribution qui tourne entièrement en RAM, publie SliTaz 5.1, sa première version stable depuis des années, en x86_64 et en i486…"
         }
       ]
     },
