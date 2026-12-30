@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-29",
+  "mise_a_jour": "2026-12-30",
   "themes": [
     {
       "id": "cyber",
@@ -7,11 +7,11 @@
       "titre_en": "Cybersecurity",
       "articles": [
         {
-          "titre": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+          "titre": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
           "lien": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
           "source": "CERT-FR",
           "date": "2026-12-24",
-          "resume": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29…"
+          "resume": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de…"
         },
         {
           "titre": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
-          "titre": "Revue de presse de l’April pour la semaine 52 de l’année 2026",
-          "lien": "https://linuxfr.org/news/revue-de-presse-de-l-april-pour-la-semaine-52-de-l-annee-2026",
+          "titre": "Association LinuxFr et site LinuxFr.org en 2025/2026",
+          "lien": "https://linuxfr.org/news/association-linuxfr-et-site-linuxfr-org-en-2025-2026",
           "source": "LinuxFR",
           "date": "2026-12-29",
-          "resume": "Cette revue de presse sur Internet fait partie du travail de veille mené par l’April dans le cadre de son action de défense et de promotion du logiciel libre…"
+          "resume": "Le 17 décembre 2026 a eu lieu une assemblée générale (couvrant statutairement la période du 1ᵉʳ octobre 2025 au 30 septembre 2026). Récemment, le 24 août 2026…"
         },
         {
-          "titre": "pyinfra : votre infrastructure mérite du vrai code Python, pas de la soupe YAML",
-          "lien": "https://linuxfr.org/news/pyinfra-votre-infrastructure-merite-du-vrai-code-python-pas-de-la-soupe-yaml",
+          "titre": "Rétrospective 2026 du site LinuxFr et du podcast Projets Libres",
+          "lien": "https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres",
           "source": "LinuxFR",
           "date": "2026-12-29",
-          "resume": "Le YAML devait être un format simple, lisible et reposant. Il est devenu la deuxième plaie de l'informatique, juste derrière Kubernetes, qui a d'ailleurs…"
+          "resume": "L’équipe de Projets Libres vous propose une retrospective de l’année 2026, sur le site LinuxFr et le podcast. De l’impact de l’IA à nos actions et souhaits…"
         },
         {
-          "titre": "April, mots croisés, prairie de lamas et soutien financier",
-          "lien": "https://linuxfr.org/news/april-mots-croises-prairie-de-lamas-et-soutien-financier",
+          "titre": "Naissance de WLBR: l'association de GIMP!… en France!",
+          "lien": "https://linuxfr.org/news/naissance-de-wlbr-l-association-de-gimp-en-france",
           "source": "LinuxFR",
-          "date": "2026-12-28",
-          "resume": "Pour les dernières campagnes de soutien financier de l’April (rappelez-vous les gazettes du Lama déchaîné) je vous envoyais des messages chaque semaine, à…"
+          "date": "2026-12-29",
+          "resume": "L'équipe de GIMP est heureuse d'annoncer la naissance de son organisme à but non-lucratif: WLBR . Indice: vous pouvez le prononcer comme \"Wilber\", la mascotte…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
-          "lien": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+          "titre": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
+          "lien": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
           "source": "IT-Connect",
-          "date": "2026-12-29",
-          "resume": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ? Le…"
+          "date": "2026-12-30",
+          "resume": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes. Le post…"
         },
         {
-          "titre": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
-          "lien": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+          "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+          "lien": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
           "source": "IT-Connect",
-          "date": "2026-12-28",
-          "resume": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait. Le post…"
+          "date": "2026-12-30",
+          "resume": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le…"
         },
         {
-          "titre": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
-          "lien": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+          "titre": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
+          "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
           "source": "IT-Connect",
-          "date": "2026-12-28",
-          "resume": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger. Le post…"
+          "date": "2026-12-30",
+          "resume": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU…"
         }
       ]
     },
