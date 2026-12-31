@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2026-12-30",
+  "mise_a_jour": "2026-12-31",
   "themes": [
     {
       "id": "cyber",
@@ -35,25 +35,25 @@
       "titre_en": "Linux & open source",
       "articles": [
         {
+          "titre": "Aux origines du second GPU, une bande de fidèles collègues de la Silicon Valley",
+          "lien": "https://linuxfr.org/news/aux-origines-du-second-gpu-une-bande-de-fideles-collegues-de-la-silicon-valley",
+          "source": "LinuxFR",
+          "date": "2026-12-31",
+          "resume": "Si vous pouvez lire ces lignes, c'est (probablement) grâce à un GPU . Cette puce a été initialement conçue pour délester le processeur central (le \"C\" dans CPU…"
+        },
+        {
+          "titre": "MOOC pour se former à l'écoconception logicielle",
+          "lien": "https://linuxfr.org/news/mooc-pour-se-former-a-l-ecoconception-logicielle",
+          "source": "LinuxFR",
+          "date": "2026-12-30",
+          "resume": "Comme vous l’avez certainement remarqué, le poids (en octets) des pages web et des applications ne fait que croître au fil des ans. Cela demande de plus en…"
+        },
+        {
           "titre": "Association LinuxFr et site LinuxFr.org en 2025/2026",
           "lien": "https://linuxfr.org/news/association-linuxfr-et-site-linuxfr-org-en-2025-2026",
           "source": "LinuxFR",
           "date": "2026-12-29",
           "resume": "Le 17 décembre 2026 a eu lieu une assemblée générale (couvrant statutairement la période du 1ᵉʳ octobre 2025 au 30 septembre 2026). Récemment, le 24 août 2026…"
-        },
-        {
-          "titre": "Rétrospective 2026 du site LinuxFr et du podcast Projets Libres",
-          "lien": "https://linuxfr.org/news/retrospective-2026-du-site-linuxfr-et-du-podcast-projets-libres",
-          "source": "LinuxFR",
-          "date": "2026-12-29",
-          "resume": "L’équipe de Projets Libres vous propose une retrospective de l’année 2026, sur le site LinuxFr et le podcast. De l’impact de l’IA à nos actions et souhaits…"
-        },
-        {
-          "titre": "Naissance de WLBR: l'association de GIMP!… en France!",
-          "lien": "https://linuxfr.org/news/naissance-de-wlbr-l-association-de-gimp-en-france",
-          "source": "LinuxFR",
-          "date": "2026-12-29",
-          "resume": "L'équipe de GIMP est heureuse d'annoncer la naissance de son organisme à but non-lucratif: WLBR . Indice: vous pouvez le prononcer comme \"Wilber\", la mascotte…"
         }
       ]
     },
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
-          "lien": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
+          "titre": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+          "lien": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
           "source": "IT-Connect",
-          "date": "2026-12-30",
-          "resume": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes. Le post…"
+          "date": "2026-12-31",
+          "resume": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer. Le post UniFi…"
         },
         {
-          "titre": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
-          "lien": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+          "titre": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+          "lien": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
           "source": "IT-Connect",
-          "date": "2026-12-30",
-          "resume": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir. Le…"
+          "date": "2026-12-31",
+          "resume": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir. Le post Faille…"
         },
         {
-          "titre": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-          "lien": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
+          "titre": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+          "lien": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
           "source": "IT-Connect",
-          "date": "2026-12-30",
-          "resume": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU…"
+          "date": "2026-12-31",
+          "resume": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel. Le…"
         }
       ]
     },
