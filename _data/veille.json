@@ -1,5 +1,5 @@
 {
-  "mise_a_jour": "2027-01-01",
+  "mise_a_jour": "2027-01-02",
   "themes": [
     {
       "id": "cyber",
@@ -63,25 +63,25 @@
       "titre_en": "Systems & networks",
       "articles": [
         {
-          "titre": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",
-          "lien": "https://www.it-connect.fr/grok-5-beta-ia-elon-musk/",
+          "titre": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
+          "lien": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/",
           "source": "IT-Connect",
-          "date": "2026-12-31",
-          "resume": "SpaceX a dévoilé Grok 5 en bêta. Benchmarks, coût, tarifs de l'API, accès : que vaut l'IA d'Elon Musk face à Claude, GPT et Gemini ? Voici l'essentiel. Le post…"
+          "date": "2027-01-02",
+          "resume": "Ladybird, le navigateur open source doté de son propre moteur, arrive sur Windows en alpha. Extensions, limites, installation : voici l'essentiel à savoir. Le…"
         },
         {
-          "titre": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
-          "lien": "https://www.it-connect.fr/github-actions-faille-corrigee-perturbations/",
+          "titre": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+          "lien": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
           "source": "IT-Connect",
-          "date": "2026-12-31",
-          "resume": "GitHub Actions a tourné au ralenti le 30 décembre 2026 : une faille de sécurité était corrigée en urgence. Faut-il renouveler vos secrets ? Voici l'essentiel…"
+          "date": "2027-01-02",
+          "resume": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger. Le post…"
         },
         {
-          "titre": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
-          "lien": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+          "titre": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
+          "lien": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
           "source": "IT-Connect",
-          "date": "2026-12-31",
-          "resume": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait. Le post Parcoursup…"
+          "date": "2027-01-01",
+          "resume": "Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir. Le post…"
         }
       ]
     },
@@ -90,6 +90,13 @@
       "titre": "Intelligence artificielle",
       "titre_en": "Artificial intelligence",
       "articles": [
+        {
+          "titre": "Claude a transmis pendant deux ans et demi des titres de conversations à un prestataire antifraude",
+          "lien": "https://www.actuia.com/actualite/claude-a-transmis-pendant-deux-ans-et-demi-des-titres-de-conversations-a-un-prestataire-antifraude/",
+          "source": "ActuIA",
+          "date": "2027-01-02",
+          "resume": "Anthropic a envoyé par erreur à Sift, de juin 2024 à décembre 2026, des titres de conversations, de projets et d'artefacts de Claude, tous forfaits compris…"
+        },
         {
           "titre": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
           "lien": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
@@ -103,13 +110,6 @@
           "source": "ActuIA",
           "date": "2026-12-18",
           "resume": "D'après une enquête de Bain & Company publiée le 23 novembre 2026, 77 % des responsables financiers de grandes entreprises ont constaté des coûts d'agents d'IA…"
-        },
-        {
-          "titre": "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
-          "lien": "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
-          "source": "ActuIA",
-          "date": "2026-12-17",
-          "resume": "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes…"
         }
       ]
     }
